@@ -9,4 +9,5 @@ To do:
 3. Makefile
 4. Gif-pics (After one shot)
 5. Add some features?
+6. Fix sound
 
