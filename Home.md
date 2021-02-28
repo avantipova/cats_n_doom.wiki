@@ -4,19 +4,29 @@ Welcome to the cats_n_doom wiki!
 
 To do:
 
-1. Norminette
-2. Editor 
-3. Makefile
-4. Gif-pics (After one shot)
-5. Add some features?
-6. Fix sound
-7. Check leaks
-8. Make exit visible
-9. Create new maps (some are leaking now) 
+* - Anna
+& - Baylak
+$ - Maxim 
+
+1. Norminette $ * &
+2. Editor *
+3. Makefile &
+4. Gif-pics (After one shot) $
+5. Add some features? - change textures to Mars * &
+6. Fix sound $
+7. Check leaks $ * &
+8. Make exit visible *
+9. Create new maps (some are leaking now) *
+10. Inclined walls *
+11. On-screen text display *
+12. Skybox, ambiance, transparent walls &
+13. Try to lift player $
+14. ADD ESC *
+15 DOORS KEYS ELEVATORS - $
 
 Wolf3D features:
 - move with keys ✅
-- close on ESC or red cross ✅
+- close on ESC or red cross ✅  ADD ESC
 - textures on the walls ✅
 
 Visual Elements:
@@ -79,6 +89,6 @@ group work ✅
 atmosphere and decor are meticulous
 network
 
-crazy bonuses 0-5
+crazy bonuses 0-5 maybe BSP-trees, LAVA MINUS LIFE, BLOCKING OBJECTS
 
 
