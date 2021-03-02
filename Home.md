@@ -4,7 +4,7 @@ Welcome to the cats_n_doom wiki!
 
 To do:
 
-* - Anna
+\* - Anna
 & - Baylak
 $ - Maxim 
 
