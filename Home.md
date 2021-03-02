@@ -10,7 +10,7 @@ $ - Maxim
 
 1. Norminette $ * &
 2. Editor *
-3. Makefile &
+3. Makefile & ✅
 4. Gif-pics (After one shot) $
 5. Add some features? - change textures to Mars * &
 6. Fix sound $
@@ -19,7 +19,7 @@ $ - Maxim
 9. Create new maps (some are leaking now) *
 10. Inclined walls *
 11. On-screen text display *
-12. Skybox, ambiance, transparent walls &
+12. Skybox, ambiance, transparent walls & ♻️
 13. Try to lift player $
 14. ADD ESC *
 15. DOORS KEYS ELEVATORS - $
