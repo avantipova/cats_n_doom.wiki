@@ -21,7 +21,7 @@ $ - Maxim
 11. On-screen text display *
 12. Skybox, ambiance, transparent walls & ♻️
 13. Try to lift player $
-14. ADD ESC *
+14. ADD ESC *✅
 15. DOORS KEYS ELEVATORS - $
 
 Wolf3D features:
