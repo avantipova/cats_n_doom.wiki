@@ -26,7 +26,7 @@ $ - Maxim
 
 Wolf3D features:
 - move with keys ✅
-- close on ESC or red cross ✅  ADD ESC
+- close on ESC or red cross ✅ 
 - textures on the walls ✅
 
 Visual Elements:
