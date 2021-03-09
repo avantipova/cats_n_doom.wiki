@@ -91,4 +91,7 @@ network
 
 crazy bonuses 0-5 maybe BSP-trees, LAVA MINUS LIFE, BLOCKING OBJECTS
 
+How to make transparent bmp file:
+https://www.remove.bg/upload - change background to ff00ff
+
 
