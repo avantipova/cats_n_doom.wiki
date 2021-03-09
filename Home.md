@@ -89,7 +89,8 @@ group work ✅
 atmosphere and decor are meticulous
 network
 
-crazy bonuses 0-5 maybe BSP-trees, LAVA MINUS LIFE, BLOCKING OBJECTS
+crazy bonuses 0-5 maybe BSP-trees, LAVA MINUS LIFE, BLOCKING OBJECTS 
+maybe add screenshots
 
 How to make transparent bmp file:
 https://www.remove.bg/upload - change background to ff00ff
