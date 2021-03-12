@@ -13,7 +13,7 @@ $ - Maxim
 3. Makefile & ✅
 4. Gif-pics (After one shot) $
 5. Add some features? - change textures to Mars * &
-6. Fix sound $
+6. Fix sound $ ♻️
 7. Check leaks $ * &
 8. Make exit visible *
 9. Create new maps (some are leaking now) *
