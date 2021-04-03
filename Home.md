@@ -11,7 +11,7 @@ $ - Maxim
 1. Norminette $ * &
 2. Editor *
 3. Makefile & ✅
-4. Gif-pics (After one shot) $
+4. Gif-pics (After one shot) $✅
 5. Add some features? - change textures to Mars * &
 6. Fix sound $ ♻️
 7. Check leaks $ * &
