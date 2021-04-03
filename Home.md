@@ -13,16 +13,16 @@ $ - Maxim
 3. Makefile & ✅
 4. Gif-pics (After one shot) $✅
 5. Add some features? - change textures to Mars * &
-6. Fix sound $ ♻️
+6. Fix sound и сделать кнопки включения/выключения звука$ ♻️
 7. Check leaks $ * &
-8. Make exit visible *
+8. Make exit visible *✅
 9. Create new maps (some are leaking now) *
-10. Inclined walls *
-11. On-screen text display *
-12. Skybox, ambiance, transparent walls & ♻️
-13. Try to lift player $
-14. ADD ESC *✅
-15. DOORS KEYS ELEVATORS - $
+10. On-screen text display *
+11. Skybox, ambiance, transparent walls & ♻️
+12. Try to lift player $
+13. ADD ESC *✅
+14. DOORS KEYS ELEVATORS - $
+15. НАЗВАНИЕ ЗАСТАВКА - *
 
 Wolf3D features:
 - move with keys ✅
