@@ -23,6 +23,7 @@ $ - Maxim
 13. ADD ESC *✅
 14. DOORS KEYS ELEVATORS - $
 15. НАЗВАНИЕ ЗАСТАВКА - *
+16. Добавить usage
 
 Wolf3D features:
 - move with keys ✅
